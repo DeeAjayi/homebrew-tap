@@ -1,28 +1,28 @@
 class Ocluso < Formula
   desc "Keeps API keys out of files, chats and logs; commands and AI agents can use them"
   homepage "https://deeajayi.github.io/ocluso/"
-  version "0.10.0"
+  version "0.11.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/DeeAjayi/ocluso/releases/download/v0.10.0/ocluso_0.10.0_darwin_arm64.tar.gz"
-      sha256 "ba11ea5dcfa33328f5cd3bd7c09d1288832b0c95c269876ec599a7483f46f709"
+      url "https://github.com/DeeAjayi/ocluso/releases/download/v0.11.0/ocluso_0.11.0_darwin_arm64.tar.gz"
+      sha256 "3e183135a8c21802051f34f11fb5896f7043dec9800abe3776d6fa4c74ec1ee9"
     end
     on_intel do
-      url "https://github.com/DeeAjayi/ocluso/releases/download/v0.10.0/ocluso_0.10.0_darwin_amd64.tar.gz"
-      sha256 "0a0a2c8199e37aaf6adcc21a380b584335394405e97cf65eaa1990e497dc5379"
+      url "https://github.com/DeeAjayi/ocluso/releases/download/v0.11.0/ocluso_0.11.0_darwin_amd64.tar.gz"
+      sha256 "96bc55a6eca6a71e0748b130de8eb5c3baee63459c1ae65b40364b230a1548e4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/DeeAjayi/ocluso/releases/download/v0.10.0/ocluso_0.10.0_linux_arm64.tar.gz"
-      sha256 "7bc2477518e58348933c786e7b3b8d48601dd316eafb8c87f5bc50688a9c09fc"
+      url "https://github.com/DeeAjayi/ocluso/releases/download/v0.11.0/ocluso_0.11.0_linux_arm64.tar.gz"
+      sha256 "d1f8254c9d0ea19928cbce90f7921a02fec86867b24d59bc319e9afd35fc4cd7"
     end
     on_intel do
-      url "https://github.com/DeeAjayi/ocluso/releases/download/v0.10.0/ocluso_0.10.0_linux_amd64.tar.gz"
-      sha256 "d5561bad60310a3362804362272cbeed738720d1b79180e3267584c49043bbff"
+      url "https://github.com/DeeAjayi/ocluso/releases/download/v0.11.0/ocluso_0.11.0_linux_amd64.tar.gz"
+      sha256 "acf1315da3432cb4d32f9197f18f9d9d0f41ccb7d8758fdca3ec7a495bb1a962"
     end
   end
 
