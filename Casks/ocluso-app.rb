@@ -1,6 +1,6 @@
 cask "ocluso-app" do
-  version "0.11.0"
-  sha256 "ee054178e930b11e3eda8f23e5440e1dba74df142e52b942b053e5c4ee42c30a"
+  version "0.12.0"
+  sha256 "91a67ee3963d35f3f13ad1a20bf707190d1a0b72cd1de688d7be16f7ffb0ff31"
 
   url "https://github.com/DeeAjayi/ocluso/releases/download/v#{version}/Ocluso.zip"
   name "Ocluso"
